@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>登录</title>
+  <link href="./css/login.css" type="text/css" rel="stylesheet"/>
+  <script src="./js/login.js"></script>
+</head>
+<body>
+<div class="form">
+    <div>
+        <h2 class ="title">用户登录</h2>
+        <div class="inputBox">
+            <label for="username">用户名:</label>
+            <input type="text"  id="username" name="username" required="required" placeholder="请输入用户名"/>
+        </div>
+        <div class="inputBox">
+            <label for="password">密码: </label>
+            <input type="password"  id="password" name="password" required="required" placeholder="请输入密码"/>
+        </div>
+        <div class="btn">
+            <button  onclick="login()">登录</button>
+            <a href="register.html">注册</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>
